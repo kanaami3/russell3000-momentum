@@ -1,12 +1,12 @@
 {
- "asof": "2026-12-02",
- "generated_at_jst": "2026-12-02T14:41:59+09:00",
+ "asof": "2026-12-03",
+ "generated_at_jst": "2026-12-03T19:09:46+09:00",
  "source": "https://www.jpx.co.jp/listing/stocks/new/",
- "cutoff": "2024-12-01",
+ "cutoff": "2024-12-02",
  "years_back": 2,
  "pages_failed": 0,
  "count": 143,
- "upcoming": 11,
+ "upcoming": 10,
  "ipos": [
   {
    "code": "711A",
@@ -30,8 +30,8 @@
    "listing_date": "2026-12-18",
    "approval_date": "2026-11-18",
    "market": "グロース",
-   "band_low": null,
-   "band_high": null,
+   "band_low": 1800.0,
+   "band_high": 1890.0,
    "offer_price": null,
    "public_shares_k": 580.0,
    "secondary_shares_k": 610.7,
@@ -45,8 +45,8 @@
    "listing_date": "2026-12-18",
    "approval_date": "2026-11-16",
    "market": "グロース",
-   "band_low": null,
-   "band_high": null,
+   "band_low": 1420.0,
+   "band_high": 1620.0,
    "offer_price": null,
    "public_shares_k": 50.0,
    "secondary_shares_k": 636.6,
@@ -137,7 +137,7 @@
    "market": "グロース",
    "band_low": 1960.0,
    "band_high": 2050.0,
-   "offer_price": null,
+   "offer_price": 2050.0,
    "public_shares_k": 271.8,
    "secondary_shares_k": 576.5,
    "trading_unit": 100.0,
@@ -171,7 +171,7 @@
    "public_shares_k": 50.0,
    "secondary_shares_k": 8684.0,
    "trading_unit": 100.0,
-   "listed": false
+   "listed": true
   },
   {
    "code": "667A",
