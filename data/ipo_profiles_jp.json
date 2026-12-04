@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T19:09:49+09:00",
+ "updated_at": "2026-12-05T01:55:28+09:00",
  "profiles": {
   "648A": {
    "summary_en": "LECRE Inc. designs, develops, and provides AI-based software-as-a-service (SaaS) solutions and digital transformation (DX) platforms. The company develops and operates a device-integrated, AI cloud-based Record DX platform that enables organizations to capture, manage, structure, and analyze field data, such as photographs, videos, and text records. It caters to the construction, maintenance, repair, inspection, childcare, and education sectors. LECRE Inc. was formerly known as TriWorks Corp. The company was incorporated in 1995 and is based in Minato, Japan.",
@@ -2078,12 +2078,22 @@
    "summary_ja": "国内外で急成長する未上場の有力企業や、評価額が高い企業（ユニコーン）を主な投資対象とするベンチャーキャピタルです。投資家から資金を集めて専門のファンドを設立・運用し、有望企業への投資機会を提供することで運用報酬などを得ています。"
   },
   "669A": {
-   "ok": false,
-   "checked_at": "2026-11-27"
+   "summary_en": "M&A Loyal Advisory Co., Ltd. provides merger and acquisition intermediary and advisory services, primarily for small and mid-sized enterprises in Japan. The company offers sell-side advisory services for business owners seeking to transfer or sell their businesses, including individual consultations, company valuation, candidate matching, negotiation support, and closing support. It also provides buy-side advisory services for companies pursuing acquisitions or growth through M&A, including target identification and matching. Additionally, the company offers financial advisory services, including support for carve-out transactions by listed companies and M&A involving private equity fund exit deals. It provides business and stock valuation services through an online simple valuation simulation tool and consultant-led valuations. The company also offers industry-specific M&A advisory through dedicated teams serving construction, IT and software, healthcare and clinics, facility installation, and logistics, as well as M&A services for medical corporations. It also conducts seminars on business succession planning and M&A. M&A Loyal Advisory Co., Ltd. was incorporated in 2021 and is based in Chiyoda, Japan, with additional offices in Tokyo and Osaka.",
+   "sector_en": "Industrials",
+   "industry_en": "Consulting Services",
+   "employees": null,
+   "website": "https://ma-la.co.jp",
+   "city": "Chiyoda",
+   "market_cap": null,
+   "sector_ja": "資本財・サービス",
+   "ok": true,
+   "checked_at": "2026-12-05",
+   "biz_ja": "日本の中小企業を対象としたM&Aの仲介・助言",
+   "summary_ja": "国内の中小企業を中心に、事業の売り手と買い手を結びつけるM&Aの仲介・助言サービスを行っています。事業の売却を望む経営者に対しては評価や交渉、契約までの支援を全般的に提供します。また、買収による成長を目指す企業に対しては対象企業の選定やマッチングを行い、これらの仲介・アドバイザリー業務から収益を得ています。"
   },
   "673A": {
    "ok": false,
-   "checked_at": "2026-11-28"
+   "checked_at": "2026-12-05"
   },
   "674A": {
    "ok": false,
@@ -2091,19 +2101,19 @@
   },
   "677A": {
    "ok": false,
-   "checked_at": "2026-11-27"
+   "checked_at": "2026-12-05"
   },
   "676A": {
    "ok": false,
-   "checked_at": "2026-11-27"
+   "checked_at": "2026-12-05"
   },
   "681A": {
    "ok": false,
-   "checked_at": "2026-11-28"
+   "checked_at": "2026-12-05"
   },
   "679A": {
    "ok": false,
-   "checked_at": "2026-11-28"
+   "checked_at": "2026-12-05"
   },
   "688A": {
    "ok": false,
@@ -2123,5 +2133,5 @@
   }
  },
  "count": 160,
- "ok_count": 148
+ "ok_count": 149
 }
