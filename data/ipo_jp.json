@@ -1,12 +1,12 @@
 {
- "asof": "2026-12-05",
- "generated_at_jst": "2026-12-05T01:55:23+09:00",
+ "asof": "2026-12-08",
+ "generated_at_jst": "2026-12-08T06:47:18+09:00",
  "source": "https://www.jpx.co.jp/listing/stocks/new/",
- "cutoff": "2024-12-04",
+ "cutoff": "2024-12-07",
  "years_back": 2,
  "pages_failed": 0,
- "count": 143,
- "upcoming": 10,
+ "count": 141,
+ "upcoming": 9,
  "ipos": [
   {
    "code": "711A",
@@ -99,21 +99,6 @@
    "listed": false
   },
   {
-   "code": "679A",
-   "name": "（株）WHI Holdings",
-   "technical": true,
-   "listing_date": "2026-12-15",
-   "approval_date": "2026-11-13",
-   "market": "プライム",
-   "band_low": 2340.0,
-   "band_high": 2460.0,
-   "offer_price": null,
-   "public_shares_k": null,
-   "secondary_shares_k": 42735.2,
-   "trading_unit": 100.0,
-   "listed": false
-  },
-  {
    "code": "676A",
    "name": "スマートニュース（株）",
    "technical": false,
@@ -122,7 +107,7 @@
    "market": "グロース",
    "band_low": 1390.0,
    "band_high": 1400.0,
-   "offer_price": null,
+   "offer_price": 1400.0,
    "public_shares_k": null,
    "secondary_shares_k": 8081.5,
    "trading_unit": 100.0,
@@ -2135,21 +2120,6 @@
    "offer_price": 1080.0,
    "public_shares_k": 600.0,
    "secondary_shares_k": 1861.6,
-   "trading_unit": 100.0,
-   "listed": true
-  },
-  {
-   "code": "280A",
-   "name": "（株）ＴＭＨ",
-   "technical": false,
-   "listing_date": "2024-12-04",
-   "approval_date": "2024-10-31",
-   "market": "グロース",
-   "band_low": 1400.0,
-   "band_high": 1500.0,
-   "offer_price": 1500.0,
-   "public_shares_k": 190.0,
-   "secondary_shares_k": 415.0,
    "trading_unit": 100.0,
    "listed": true
   }
