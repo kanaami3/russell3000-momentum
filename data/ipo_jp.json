@@ -1,12 +1,12 @@
 {
- "asof": "2026-12-08",
- "generated_at_jst": "2026-12-08T06:47:18+09:00",
+ "asof": "2026-12-09",
+ "generated_at_jst": "2026-12-09T05:18:50+09:00",
  "source": "https://www.jpx.co.jp/listing/stocks/new/",
- "cutoff": "2024-12-07",
+ "cutoff": "2024-12-08",
  "years_back": 2,
  "pages_failed": 0,
  "count": 141,
- "upcoming": 9,
+ "upcoming": 8,
  "ipos": [
   {
    "code": "711A",
@@ -141,7 +141,7 @@
    "public_shares_k": 5080.8,
    "secondary_shares_k": 12216.6,
    "trading_unit": 100.0,
-   "listed": false
+   "listed": true
   },
   {
    "code": "669A",
