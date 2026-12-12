@@ -379,6 +379,7 @@
               <span class="text-[9px] px-1 rounded shrink-0" :class="shikihoTierClass(p.tier)" x-text="p.tier"></span>
               <span class="font-mono text-[10px] text-slate-500" x-text="p.code"></span>
               <span class="font-bold text-slate-900 truncate" x-text="p.name"></span>
+              <span x-show="p.watch" class="text-[9px] px-1 rounded bg-violet-100 text-violet-800 shrink-0" x-text="'⏳' + p.watch"></span>
               <span class="ml-auto font-bold text-emerald-700 shrink-0" x-text="p.yield.toFixed(2)+'%'"></span>
             </div>
             <div class="mt-1 pl-1 text-[11px] text-slate-600 flex flex-wrap gap-x-3">
@@ -388,6 +389,7 @@
               <span class="text-emerald-700" x-text="p.hike"></span>
             </div>
             <div x-show="p.reason" class="mt-0.5 pl-1 text-[11px] text-slate-700" x-text="'💡 ' + p.reason"></div>
+            <div x-show="p.watch_note" class="mt-0.5 pl-1 text-[11px] text-violet-700" x-text="'⏳ ' + p.watch_note"></div>
           </div>
         </template>
       </div>
@@ -412,6 +414,7 @@
                 <td class="py-1.5 pr-2 whitespace-nowrap">
                   <span class="font-mono text-[10px] text-slate-500" x-text="p.code"></span>
                   <span class="font-bold text-slate-900" x-text="p.name"></span>
+                  <span x-show="p.watch" class="text-[10px] px-1 rounded bg-violet-100 text-violet-800" :title="p.watch_note" x-text="'⏳' + p.watch"></span>
                 </td>
                 <td class="py-1.5 pr-2 text-right font-semibold text-emerald-700" x-text="p.yield.toFixed(2)+'%'"></td>
                 <td class="py-1.5 pr-2 text-right" x-text="p.per.toFixed(1)"></td>
@@ -420,6 +423,7 @@
                 <td class="py-1.5 text-slate-700">
                   <span x-text="p.reason || ''"></span>
                   <span class="text-[10px] text-emerald-700 whitespace-nowrap" x-text="'(' + p.hike + ')'"></span>
+                  <div x-show="p.watch_note" class="text-[10px] text-violet-700" x-text="'⏳ ' + p.watch_note"></div>
                 </td>
               </tr>
             </template>
