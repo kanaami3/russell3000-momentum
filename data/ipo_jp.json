@@ -1,12 +1,12 @@
 {
- "asof": "2026-12-12",
- "generated_at_jst": "2026-12-12T10:26:14+09:00",
+ "asof": "2026-12-15",
+ "generated_at_jst": "2026-12-15T13:58:16+09:00",
  "source": "https://www.jpx.co.jp/listing/stocks/new/",
- "cutoff": "2024-12-11",
+ "cutoff": "2024-12-14",
  "years_back": 2,
  "pages_failed": 0,
- "count": 139,
- "upcoming": 6,
+ "count": 136,
+ "upcoming": 5,
  "ipos": [
   {
    "code": "711A",
@@ -96,7 +96,7 @@
    "public_shares_k": null,
    "secondary_shares_k": 8081.5,
    "trading_unit": 100.0,
-   "listed": false
+   "listed": true
   },
   {
    "code": "674A",
@@ -2045,51 +2045,6 @@
    "offer_price": 700.0,
    "public_shares_k": null,
    "secondary_shares_k": 12148.2,
-   "trading_unit": 100.0,
-   "listed": true
-  },
-  {
-   "code": "288A",
-   "name": "ラクサス・テクノロジーズ（株）",
-   "technical": false,
-   "listing_date": "2024-12-13",
-   "approval_date": "2024-11-12",
-   "market": "グロース",
-   "band_low": 272.0,
-   "band_high": 281.0,
-   "offer_price": 281.0,
-   "public_shares_k": 6543.6,
-   "secondary_shares_k": 928.8,
-   "trading_unit": 100.0,
-   "listed": true
-  },
-  {
-   "code": "286A",
-   "name": "（株）ユカリア",
-   "technical": false,
-   "listing_date": "2024-12-12",
-   "approval_date": "2024-11-08",
-   "market": "グロース",
-   "band_low": 1020.0,
-   "band_high": 1060.0,
-   "offer_price": 1060.0,
-   "public_shares_k": 3942.9,
-   "secondary_shares_k": 6368.0,
-   "trading_unit": 100.0,
-   "listed": true
-  },
-  {
-   "code": "7075",
-   "name": "（株）ＱＬＳホールディングス",
-   "technical": false,
-   "listing_date": "2024-12-11",
-   "approval_date": "2024-11-25",
-   "market": "グロース",
-   "band_low": null,
-   "band_high": null,
-   "offer_price": 835.0,
-   "public_shares_k": 100.0,
-   "secondary_shares_k": 735.2,
    "trading_unit": 100.0,
    "listed": true
   }
