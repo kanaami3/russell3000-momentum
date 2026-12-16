@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T13:58:19+09:00",
+ "updated_at": "2026-12-16T12:40:28+09:00",
  "profiles": {
   "648A": {
    "summary_en": "LECRE Inc. designs, develops, and provides AI-based software-as-a-service (SaaS) solutions and digital transformation (DX) platforms. The company develops and operates a device-integrated, AI cloud-based Record DX platform that enables organizations to capture, manage, structure, and analyze field data, such as photographs, videos, and text records. It caters to the construction, maintenance, repair, inspection, childcare, and education sectors. LECRE Inc. was formerly known as TriWorks Corp. The company was incorporated in 1995 and is based in Minato, Japan.",
@@ -2106,8 +2106,18 @@
    "summary_ja": "住宅を複数のオーナーで共同保有できるサービスと、その物件管理を手がけています。家具や設備の手配、清掃や修繕などの維持管理を一括で担い、年間利用日数に応じた専用収納の提供も行います。物件の持分比率や実際の利用状況に応じた月々の支払額や管理費をオーナーから受け取ることで収益を得ています。"
   },
   "674A": {
-   "ok": false,
-   "checked_at": "2026-12-09"
+   "summary_en": "Beyont Ltd. provides artificial intelligence development and implementation services. It offers artificial intelligence development and implementation, talent and organizational development, adoption, operational support, and quantum computing related services. The company also provides artificial intelligence skill up services for employees. Beyont Ltd. was formerly known as SKILLUP NeXt, Ltd. and changed its name to Beyont Ltd. in July 2026. Beyont Ltd. was founded in 2018 and is based in Chiyoda, Japan.",
+   "sector_en": "Technology",
+   "industry_en": "Software - Infrastructure",
+   "employees": null,
+   "website": "https://beyont.jp",
+   "city": "Chiyoda",
+   "market_cap": null,
+   "sector_ja": "情報技術",
+   "ok": true,
+   "checked_at": "2026-12-16",
+   "biz_ja": "企業のAI活用や量子技術の導入・人材育成を支援",
+   "summary_ja": "AI（人工知能）のシステム開発や導入支援、運用サポートを行う企業です。社内でのAI活用を後押しするため、社員向けのスキルアップ支援や組織作りも手がけています。また、量子コンピューティングに関するサービスも提供しており、自社業務にAIや先端技術を取り入れたい企業などから、開発や育成などの支援対価を得ています。"
   },
   "677A": {
    "ok": false,
@@ -2143,5 +2153,5 @@
   }
  },
  "count": 160,
- "ok_count": 150
+ "ok_count": 151
 }
