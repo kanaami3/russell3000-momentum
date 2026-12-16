@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T12:40:28+09:00",
+ "updated_at": "2026-12-17T03:53:19+09:00",
  "profiles": {
   "648A": {
    "summary_en": "LECRE Inc. designs, develops, and provides AI-based software-as-a-service (SaaS) solutions and digital transformation (DX) platforms. The company develops and operates a device-integrated, AI cloud-based Record DX platform that enables organizations to capture, manage, structure, and analyze field data, such as photographs, videos, and text records. It caters to the construction, maintenance, repair, inspection, childcare, and education sectors. LECRE Inc. was formerly known as TriWorks Corp. The company was incorporated in 1995 and is based in Minato, Japan.",
@@ -2145,11 +2145,11 @@
   },
   "711A": {
    "ok": false,
-   "checked_at": "2026-12-10"
+   "checked_at": "2026-12-17"
   },
   "710A": {
    "ok": false,
-   "checked_at": "2026-12-10"
+   "checked_at": "2026-12-17"
   }
  },
  "count": 160,
