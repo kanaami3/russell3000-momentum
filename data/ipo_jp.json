@@ -1,11 +1,11 @@
 {
- "asof": "2026-12-18",
- "generated_at_jst": "2026-12-18T00:01:17+09:00",
+ "asof": "2026-12-19",
+ "generated_at_jst": "2026-12-19T01:44:37+09:00",
  "source": "https://www.jpx.co.jp/listing/stocks/new/",
- "cutoff": "2024-12-17",
+ "cutoff": "2024-12-18",
  "years_back": 2,
  "pages_failed": 0,
- "count": 136,
+ "count": 134,
  "upcoming": 1,
  "ipos": [
   {
@@ -2015,36 +2015,6 @@
    "offer_price": 1455.0,
    "public_shares_k": 21562.5,
    "secondary_shares_k": 50380.1,
-   "trading_unit": 100.0,
-   "listed": true
-  },
-  {
-   "code": "291A",
-   "name": "（株）リスキル",
-   "technical": false,
-   "listing_date": "2024-12-17",
-   "approval_date": "2024-11-14",
-   "market": "グロース",
-   "band_low": 3590.0,
-   "band_high": 3730.0,
-   "offer_price": 3730.0,
-   "public_shares_k": 80.9,
-   "secondary_shares_k": 493.4,
-   "trading_unit": 100.0,
-   "listed": true
-  },
-  {
-   "code": "287A",
-   "name": "黒田グループ（株）",
-   "technical": false,
-   "listing_date": "2024-12-17",
-   "approval_date": "2024-11-12",
-   "market": "スタンダード",
-   "band_low": 640.0,
-   "band_high": 700.0,
-   "offer_price": 700.0,
-   "public_shares_k": null,
-   "secondary_shares_k": 12148.2,
    "trading_unit": 100.0,
    "listed": true
   }

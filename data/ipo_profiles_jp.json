@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T00:01:19+09:00",
+ "updated_at": "2026-12-19T01:44:41+09:00",
  "profiles": {
   "648A": {
    "summary_en": "LECRE Inc. designs, develops, and provides AI-based software-as-a-service (SaaS) solutions and digital transformation (DX) platforms. The company develops and operates a device-integrated, AI cloud-based Record DX platform that enables organizations to capture, manage, structure, and analyze field data, such as photographs, videos, and text records. It caters to the construction, maintenance, repair, inspection, childcare, and education sectors. LECRE Inc. was formerly known as TriWorks Corp. The company was incorporated in 1995 and is based in Minato, Japan.",
@@ -2120,12 +2120,32 @@
    "summary_ja": "AI（人工知能）のシステム開発や導入支援、運用サポートを行う企業です。社内でのAI活用を後押しするため、社員向けのスキルアップ支援や組織作りも手がけています。また、量子コンピューティングに関するサービスも提供しており、自社業務にAIや先端技術を取り入れたい企業などから、開発や育成などの支援対価を得ています。"
   },
   "677A": {
-   "ok": false,
-   "checked_at": "2026-12-12"
+   "summary_en": "FOLIO Holdings Co., Ltd. provides financial infrastructure and AI-based asset management solutions. It offers platform service 4RAP that connects investment managers and financial institutions enabling the adoption of a multi-product strategy; ROBOPRO, which adjusts investment allocations based on AI-driven forecasts for market fluctuations; AI based asset management engine to investment managers as part of investment advisory services; and other AI solutions. The company was founded in 2015 and is based in Chiyoda, Japan. FOLIO Holdings Co., Ltd. operates as a subsidiary of SBIFS LLC.",
+   "sector_en": "Technology",
+   "industry_en": "Software - Infrastructure",
+   "employees": null,
+   "website": "https://folio-hd.com",
+   "city": "Chiyoda",
+   "market_cap": 44042113024,
+   "sector_ja": "情報技術",
+   "ok": true,
+   "checked_at": "2026-12-19",
+   "biz_ja": "金融機関向けのシステム提供とAI資産運用サービス",
+   "summary_ja": "金融機関と運用会社をつなぐ基盤システム「4RAP」を提供し、各社の多彩な商品展開を支えています。また、AIが市場の変動を予測して投資の配分を調整するロボアドバイザー「ROBOPRO」の運営や、運用会社に対するAIを活用した投資助言エンジンの提供など、先端技術を用いた資産運用サービスを展開しています。"
   },
   "676A": {
-   "ok": false,
-   "checked_at": "2026-12-12"
+   "summary_en": "SmartNews, Inc. engages in the development and operation of smartphone applications and internet services. The company offers SmartNews, an app that connects with media partners, delivering information about current global events and insights for everyday life; and SmartNews+, a subscription service providing articles from media outlets. It also provides Wanderland, a map app that enables to explore cities across Japan using AI; and SmartNews Ads used by advertisers to reach audience within SmartNews app, providing solutions to meet marketing objectives. SmartNews, Inc. was formerly known as Gocro, Inc. The company was founded in 2012 and is headquartered in Shibuya, Japan.",
+   "sector_en": "Technology",
+   "industry_en": "Software - Application",
+   "employees": 447,
+   "website": "https://about.smartnews.com",
+   "city": "Shibuya",
+   "market_cap": null,
+   "sector_ja": "情報技術",
+   "ok": true,
+   "checked_at": "2026-12-19",
+   "biz_ja": "ニュース配信アプリの運営と広告枠の販売",
+   "summary_ja": "国内外のニュースや生活情報を届けるアプリ「SmartNews」などを運営しています。主な収益源はアプリ内で企業向けに販売する広告枠です。また、提携メディアの記事が読める定額制サービス「SmartNews+」を提供しているほか、AI技術を活用した地図アプリの開発なども手がけています。"
   },
   "681A": {
    "ok": false,
@@ -2153,5 +2173,5 @@
   }
  },
  "count": 160,
- "ok_count": 151
+ "ok_count": 153
 }
