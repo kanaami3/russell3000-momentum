@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T01:44:41+09:00",
+ "updated_at": "2026-12-22T02:51:18+09:00",
  "profiles": {
   "648A": {
    "summary_en": "LECRE Inc. designs, develops, and provides AI-based software-as-a-service (SaaS) solutions and digital transformation (DX) platforms. The company develops and operates a device-integrated, AI cloud-based Record DX platform that enables organizations to capture, manage, structure, and analyze field data, such as photographs, videos, and text records. It caters to the construction, maintenance, repair, inspection, childcare, and education sectors. LECRE Inc. was formerly known as TriWorks Corp. The company was incorporated in 1995 and is based in Minato, Japan.",
@@ -2156,12 +2156,32 @@
    "checked_at": "2026-12-05"
   },
   "688A": {
-   "ok": false,
-   "checked_at": "2026-12-15"
+   "summary_en": "Connecty Inc. Cloud provides platform and digital communication support services in Japan. The company offers products, such as Connecty CMS on Demand for the domestic enterprise cloud CMS; CONNECTY CDP, a data integration marketing tool; and CONNECTY DSR for digital sales room. It also provides site design, UX design, and development services, including corporate website, IR website, and global website and E- commerce/membership site development. In addition, the company offers digital communication strategy and digital marketing support services; and media service operations services, such as SDGs fan, a media outlet that delivers examples of SDGs and DIGITALTEC which expands the use of digital technology and advances society. Connecty Inc. was incorporated in 2005 and is based in Shinjuku, Japan.",
+   "sector_en": "Technology",
+   "industry_en": "Software - Infrastructure",
+   "employees": null,
+   "website": "https://www.connecty.co.jp",
+   "city": "Shinjuku",
+   "market_cap": null,
+   "sector_ja": "情報技術",
+   "ok": true,
+   "checked_at": "2026-12-22",
+   "biz_ja": "企業向けWebサイト管理ツールとデジタル広報の支援",
+   "summary_ja": "大企業向けに、Webサイトを管理するクラウド型CMSやデータ統合ツール、デジタル営業支援ツールの提供を行っています。また、企業の公式サイトやIRサイト、通販サイトなどのデザイン・開発も受託しています。ITツールの利用料に加え、デジタル戦略の立案やサイト運営などのコンサルティングサービスが主な収益源です。"
   },
   "686A": {
-   "ok": false,
-   "checked_at": "2026-12-15"
+   "summary_en": "IG Holdings Corporation, a holding company, operates value added distributor business in Japan. The company provides IT products solutions and services; and system planning to implementation, construction, and after-sales support services. IG Holdings Corporation was incorporated in 2022 and is based in Kawasaki, Japan.",
+   "sector_en": "Technology",
+   "industry_en": "Information Technology Services",
+   "employees": null,
+   "website": "https://www.ig-hldgs.co.jp",
+   "city": "Kawasaki",
+   "market_cap": 10568750080,
+   "sector_ja": "情報技術",
+   "ok": true,
+   "checked_at": "2026-12-22",
+   "biz_ja": "IT機器の調達から導入・保守まで一括提供する販社",
+   "summary_ja": "国内でIT製品の付加価値販売（VAD）事業を展開する持株会社です。単に機器を売るだけでなく、システムの企画から構築、導入後のアフターサポートまでを統合的なソリューションとして提供しています。IT製品とそれに関連する専門サービスを法人顧客へ提供することで収益を得ています。"
   },
   "711A": {
    "ok": false,
@@ -2173,5 +2193,5 @@
   }
  },
  "count": 160,
- "ok_count": 153
+ "ok_count": 155
 }
