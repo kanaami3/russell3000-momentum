@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T00:48:37+09:00",
+ "updated_at": "2026-12-24T00:44:19+09:00",
  "profiles": {
   "648A": {
    "summary_en": "LECRE Inc. designs, develops, and provides AI-based software-as-a-service (SaaS) solutions and digital transformation (DX) platforms. The company develops and operates a device-integrated, AI cloud-based Record DX platform that enables organizations to capture, manage, structure, and analyze field data, such as photographs, videos, and text records. It caters to the construction, maintenance, repair, inspection, childcare, and education sectors. LECRE Inc. was formerly known as TriWorks Corp. The company was incorporated in 1995 and is based in Minato, Japan.",
@@ -2184,14 +2184,34 @@
    "summary_ja": "国内でIT製品の付加価値販売（VAD）事業を展開する持株会社です。単に機器を売るだけでなく、システムの企画から構築、導入後のアフターサポートまでを統合的なソリューションとして提供しています。IT製品とそれに関連する専門サービスを法人顧客へ提供することで収益を得ています。"
   },
   "711A": {
-   "ok": false,
-   "checked_at": "2026-12-17"
+   "summary_en": "Unitec Foods Co.,Ltd. engages in researching, developing, and exploring gelling agents and thickening polysaccharides. The company offers hydrocolloids; food ingredients; and functional ingredients. It also develops proposals for food materials allowed by original hydrocolloid preparations in Korea, China, Europe, and the United States; and provides OEM/ODM services to develop confectionery and jelly products, ready-to-eat meals and retort foods, liquid products, and powdered products. In addition, the company provides food product development consulting services. The company was founded in 2002 and is headquartered in Chuo, Japan. Unitec Foods Co.,Ltd. is a subsidiary of Fuji Nihon Corporation.",
+   "sector_en": "Consumer Defensive",
+   "industry_en": "Food Distribution",
+   "employees": 79,
+   "website": "https://www.unitecfoods.co.jp",
+   "city": "Chuo",
+   "market_cap": null,
+   "sector_ja": "生活必需品",
+   "ok": true,
+   "checked_at": "2026-12-24",
+   "biz_ja": "食品の食感を調整する素材の研究開発とOEM提供",
+   "summary_ja": "ゼリーなどの食感を作るゲル化剤や、とろみをつける多糖類などの食品素材を研究開発・販売しています。海外向け素材の提案や、菓子・レトルト食品などのOEM・ODM製造を手掛けます。さらに食品開発のコンサルティングも行い、食品メーカーなどを顧客として収益を得ています。"
   },
   "710A": {
-   "ok": false,
-   "checked_at": "2026-12-17"
+   "summary_en": "Growth Verse Co., Ltd. engages in the development, sale, and marketing of AI agents. The company provides AIMSTAR for marketing domain; Miseshiru and Zero for retail domain; DENWA HOUSOUKYOKU for voice domain services; and Mrs. Sil for human flow analysis. It also provides other related professional services. The company was incorporated in 2021 and is based in Minato, Japan.",
+   "sector_en": "Technology",
+   "industry_en": "Software - Infrastructure",
+   "employees": null,
+   "website": "https://growth-verse.ai",
+   "city": "Minato",
+   "market_cap": 11301097472,
+   "sector_ja": "情報技術",
+   "ok": true,
+   "checked_at": "2026-12-24",
+   "biz_ja": "企業の業務効率化を支援するAIツールの開発・販売",
+   "summary_ja": "マーケティングや店舗運営、電話対応、人流分析といった特定の目的に合わせたAIツール（AIエージェント）の開発と販売を行っています。また、これらのツール導入に伴う専門的なサポートサービスも提供しており、顧客企業の業務自動化やデータ活用を支援することで収益を得ています。"
   }
  },
  "count": 160,
- "ok_count": 155
+ "ok_count": 157
 }
