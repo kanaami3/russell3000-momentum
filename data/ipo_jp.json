@@ -1,13 +1,28 @@
 {
- "asof": "2026-12-24",
- "generated_at_jst": "2026-12-24T00:44:16+09:00",
+ "asof": "2026-12-25",
+ "generated_at_jst": "2026-12-25T00:38:40+09:00",
  "source": "https://www.jpx.co.jp/listing/stocks/new/",
- "cutoff": "2024-12-23",
+ "cutoff": "2024-12-24",
  "years_back": 2,
  "pages_failed": 0,
  "count": 131,
- "upcoming": 0,
+ "upcoming": 1,
  "ipos": [
+  {
+   "code": "719A",
+   "name": "GMOサイバーセキュリティ byイエラエ（株）",
+   "technical": false,
+   "listing_date": "2027-02-03",
+   "approval_date": "2026-12-24",
+   "market": "グロース",
+   "band_low": null,
+   "band_high": null,
+   "offer_price": null,
+   "public_shares_k": 600.0,
+   "secondary_shares_k": 2226.3,
+   "trading_unit": 100.0,
+   "listed": false
+  },
   {
    "code": "711A",
    "name": "ユニテックフーズ（株）",
@@ -1955,21 +1970,6 @@
    "offer_price": 191.0,
    "public_shares_k": 11000.0,
    "secondary_shares_k": 1428.5,
-   "trading_unit": 100.0,
-   "listed": true
-  },
-  {
-   "code": "296A",
-   "name": "令和アカウンティング・ホールディングス（株）",
-   "technical": false,
-   "listing_date": "2024-12-23",
-   "approval_date": "2024-11-18",
-   "market": "グロース",
-   "band_low": 320.0,
-   "band_high": 360.0,
-   "offer_price": 360.0,
-   "public_shares_k": 500.0,
-   "secondary_shares_k": 2500.0,
    "trading_unit": 100.0,
    "listed": true
   }
