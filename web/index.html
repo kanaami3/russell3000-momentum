@@ -363,7 +363,7 @@
       </p>
       <!-- 区分タブ -->
       <div class="flex flex-wrap gap-1.5 mb-1.5">
-        <template x-for="t in ['本命','追加','条件付き','すべて']" :key="'sot'+t">
+        <template x-for="t in ['本命','追加','条件付き','すべて'].filter(t => t === 'すべて' || shikihoRows(t).length)" :key="'sot'+t">
           <button @click="shikihoTier = t"
                   class="text-xs px-2.5 py-1 rounded-full border transition"
                   :class="shikihoTier === t ? 'bg-sky-700 text-white border-sky-700' : 'bg-white text-slate-600 border-slate-300'"
