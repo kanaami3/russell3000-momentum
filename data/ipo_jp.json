@@ -1,12 +1,12 @@
 {
- "asof": "2026-12-25",
- "generated_at_jst": "2026-12-25T00:38:40+09:00",
+ "asof": "2026-12-26",
+ "generated_at_jst": "2026-12-26T00:39:24+09:00",
  "source": "https://www.jpx.co.jp/listing/stocks/new/",
- "cutoff": "2024-12-24",
+ "cutoff": "2024-12-25",
  "years_back": 2,
  "pages_failed": 0,
- "count": 131,
- "upcoming": 1,
+ "count": 132,
+ "upcoming": 2,
  "ipos": [
   {
    "code": "719A",
@@ -20,6 +20,21 @@
    "offer_price": null,
    "public_shares_k": 600.0,
    "secondary_shares_k": 2226.3,
+   "trading_unit": 100.0,
+   "listed": false
+  },
+  {
+   "code": "720A",
+   "name": "（株）ダイオーズ",
+   "technical": false,
+   "listing_date": "2027-02-02",
+   "approval_date": "2026-12-25",
+   "market": "スタンダード",
+   "band_low": null,
+   "band_high": null,
+   "offer_price": null,
+   "public_shares_k": null,
+   "secondary_shares_k": 34947.8,
    "trading_unit": 100.0,
    "listed": false
   },
